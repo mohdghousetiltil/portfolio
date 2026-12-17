@@ -1,0 +1,8 @@
+{
+  // Static site served by Cloudflare Workers. "name" must match the Worker name in the Cloudflare dashboard.
+  "name": "portfolio",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "."
+  }
+}
